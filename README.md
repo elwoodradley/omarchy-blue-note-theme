@@ -1,6 +1,6 @@
 # Blue Note
 
-Midnight navy, cream lettering and a burnt-orange accent, inspired by the duotone photography and typography of hard bop sleeves.
+On the jazz sleeves that inspired this theme, the type can be as loud as the horn. In *After Hours*, the stacked title answers the trumpet bell across the page. In *Still Air*, the letters stretch across an almost empty stage. The same midnight blue holds both tempos together.
 
 ![Blue Note on Omarchy](preview.png)
 
